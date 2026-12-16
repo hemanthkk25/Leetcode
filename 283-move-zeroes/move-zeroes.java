@@ -5,9 +5,11 @@ class Solution {
         
         for (int j=0; j<nums.length; j++){
             if (nums[j]!=0){
-                int temp = nums[i];
+                if (i!=j){
                 nums[i]=nums[j];
-                nums[j]=temp;
+                nums[j]=0;
+                }
+                
                 i++;
             }
         }
